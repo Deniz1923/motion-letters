@@ -1,0 +1,63 @@
+{"round": "calibration, 7 settings", "variant": "G", "seed": 5002, "truth": "P", "got": "P", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "F", "seed": 5002, "truth": "L", "got": "L", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "G", "seed": 5001, "truth": "T", "got": "T", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "D", "seed": 5002, "truth": "P", "got": "P", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "B", "seed": 5002, "truth": "X", "got": "X", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "D", "seed": 5000, "truth": "X", "got": "X", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "A", "seed": 5000, "truth": "U", "got": "R", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "E", "seed": 5002, "truth": "L", "got": "L", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "A", "seed": 5001, "truth": "R", "got": "X", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "F", "seed": 5001, "truth": "N", "got": "N", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "C", "seed": 5000, "truth": "U", "got": "U", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "D", "seed": 5001, "truth": "Y", "got": "Y", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "E", "seed": 5001, "truth": "N", "got": "N", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "C", "seed": 5001, "truth": "R", "got": "R", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "E", "seed": 5000, "truth": "L", "got": "L", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "F", "seed": 5000, "truth": "T", "got": "T", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "B", "seed": 5000, "truth": "U", "got": "U", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "C", "seed": 5002, "truth": "X", "got": "X", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "A", "seed": 5002, "truth": "X", "got": "X", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "G", "seed": 5000, "truth": "C", "got": "C", "seconds": null}
+{"round": "calibration, 7 settings", "variant": "B", "seed": 5001, "truth": "R", "got": "R", "seconds": null}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1000, "truth": "VRE", "got": "VRE", "seconds": 11.3}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1001, "truth": "RNR", "got": "RNR", "seconds": 5.6}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1002, "truth": "NMK", "got": "NMK", "seconds": 2.3}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1003, "truth": "RTJ", "got": "RTJ", "seconds": 68.2}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1004, "truth": "YEA", "got": "YEA", "seconds": 2.0}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1005, "truth": "FFA", "got": "FFA", "seconds": 2.8}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1006, "truth": "VAU", "got": "VAU", "seconds": 2.2}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1007, "truth": "TNR", "got": "TNU", "seconds": 1.3}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1008, "truth": "AEM", "got": "AEM", "seconds": 10.5}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1009, "truth": "LUV", "got": "LUV", "seconds": 1.8}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1010, "truth": "FCL", "got": "FCL", "seconds": 1.8}
+{"round": "3 letters, 40 cells, 5 px", "variant": null, "seed": 1011, "truth": "TFR", "got": "TFR", "seconds": 1.6}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3000, "truth": "U", "got": "U", "seconds": 2.5}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3001, "truth": "Y", "got": "Y", "seconds": 2.4}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3002, "truth": "T", "got": "T", "seconds": 2.0}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3003, "truth": "F", "got": "F", "seconds": 2.0}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3004, "truth": "C", "got": "C", "seconds": 1.6}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3005, "truth": "N", "got": "N", "seconds": 2.0}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3006, "truth": "M", "got": "M", "seconds": 1.2}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3007, "truth": "V", "got": "V", "seconds": 2.3}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3008, "truth": "M", "got": "M", "seconds": 1.8}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3009, "truth": "T", "got": "T", "seconds": 1.8}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3010, "truth": "M", "got": "M", "seconds": 1.8}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3011, "truth": "E", "got": "E", "seconds": 1.8}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3012, "truth": "U", "got": "U", "seconds": 1.5}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3013, "truth": "F", "got": "F", "seconds": 1.4}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3014, "truth": "F", "got": "F", "seconds": 4.1}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3015, "truth": "A", "got": "A", "seconds": 5.6}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3016, "truth": "H", "got": "H", "seconds": 2.4}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3017, "truth": "H", "got": "H", "seconds": 2.2}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3018, "truth": "X", "got": "X", "seconds": 1.6}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3019, "truth": "C", "got": "C", "seconds": 2.7}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3020, "truth": "V", "got": "V", "seconds": 0.8}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3021, "truth": "E", "got": "E", "seconds": 0.8}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3022, "truth": "F", "got": "F", "seconds": 0.8}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3023, "truth": "J", "got": "J", "seconds": 1.3}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3024, "truth": "H", "got": "H", "seconds": 2.9}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3025, "truth": "P", "got": "P", "seconds": 1.1}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3026, "truth": "Y", "got": "Y", "seconds": 0.9}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3027, "truth": "U", "got": "U", "seconds": 1.0}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3028, "truth": "N", "got": "N", "seconds": 2.2}
+{"round": "1 letter, 40 cells, 5 px (the test set)", "variant": null, "seed": 3029, "truth": "R", "got": "R", "seconds": 0.9}

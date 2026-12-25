@@ -4,7 +4,9 @@ Eight frames of black and white noise. Each frame alone is random. Play them, an
 
 A person read 30 out of 30, at a median of 1.8 seconds each. The best model tested read 17.
 
-**Try it:** download `human.html` and open it in a browser. **Warning: it flickers fast. Do not open it if you have photosensitive epilepsy.**
+**[Try it in your browser](https://deniz1923.github.io/motion-letters/)**: ten letters, and after each one you see what the models said. **Warning: it flickers fast. Do not open it if you have photosensitive epilepsy.**
+
+[![One frame of noise next to the words: there is a letter in here](docs/preview.png)](https://deniz1923.github.io/motion-letters/)
 
 ## Results
 
@@ -56,10 +58,13 @@ Use a new `--seed` for puzzles nobody has seen.
 ## Files
 
 - `data/`: the 30 puzzles with answers, as shown to the models
+- `human_results.jsonl`: the human answers, including practice rounds
 - `motion.jsonl`: every answer from Claude Code and Codex, including the tuning runs at other settings
 - `kaggle_results.jsonl`: every kept answer from Kaggle
 - `motion.py`, `models.py`: generator, scoring, model calls
 - `make_kaggle.py`, `kaggle_template.py`, `kaggle_task.py`: the Kaggle version
 - `make_dataset.py`: writes `data/`
+- `make_page.py`, `page_template.html`, `docs/`: the browser demo
+- `attempts/`: nine ideas that did not work, and why
 
 Code and data are under the MIT license. The bundled DejaVu font has its own (`DejaVu-LICENSE.txt`).
