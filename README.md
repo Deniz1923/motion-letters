@@ -8,6 +8,8 @@ A person read 30 out of 30, at a median of 1.8 seconds each. The best model test
 
 ## Results
 
+Also on [Kaggle](https://www.kaggle.com/benchmarks/tasks/deniz1923/motion-letters) and [Hugging Face](https://huggingface.co/datasets/Deniz1923/motion-letters).
+
 The same 30 puzzles for everyone, one answer per puzzle. There are 17 possible letters, so guessing gets about 6%.
 
 | | Correct | 95% interval | Run through |
@@ -19,10 +21,10 @@ The same 30 puzzles for everyone, one answer per puzzle. There are 17 possible l
 | Claude Opus 5.5 | 4/30 (13%) | 5-30% | Kaggle |
 | Claude Haiku 5.5 | 3/30 (10%) | 3-26% | Kaggle |
 | GPT-6 Luna | 2/30 (7%) | 2-21% | Kaggle |
-| Grok 4.7 | 2/30 (7%) | 2-21% | Kaggle, earlier task version; per-puzzle answers not kept |
+| Grok 4.7 | 2/30 (7%) | 2-21% | Kaggle |
 | Gemini 3.8 Flash | 1/30 (3%) | 1-17% | Kaggle |
 
-Three Kaggle models ran twice because the task was updated; the table shows the second run. The first gave Haiku 1/30, Luna 2/30 and Gemini 1/30.
+Four Kaggle models ran twice because the task was updated; the table shows the second run. The first gave Haiku 1/30, Luna 2/30, Grok 2/30 and Gemini 1/30. Gemma 4 31B was started too but had not finished, so it is left out.
 
 All models ran at medium reasoning effort and could not run code. With 30 puzzles, only large gaps mean anything: Astra against Opus 5.6 is not settled.
 
